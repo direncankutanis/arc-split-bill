@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /Users/diren/Desktop/ 2>&1 | head -30)",
+      "Read(//Users/diren/Desktop//**)",
+      "WebSearch",
+      "WebFetch(domain:docs.arc.io)",
+      "WebFetch(domain:developers.circle.com)",
+      "WebFetch(domain:chainlist.org)",
+      "WebFetch(domain:lablab.ai)",
+      "WebFetch(domain:thirdweb.com)",
+      "WebFetch(domain:drpc.org)",
+      "Bash(mkdir -p /Users/diren/Desktop/arc/contracts /Users/diren/Desktop/arc/chain/contracts /Users/diren/Desktop/arc/chain/scripts /Users/diren/Desktop/arc/app/bill/\\\\[id\\\\] /Users/diren/Desktop/arc/components /Users/diren/Desktop/arc/lib /Users/diren/Desktop/arc/public && echo \"dirs created\")",
+      "Bash(npm install *)",
+      "Bash(npx next *)",
+      "Bash(npx hardhat *)",
+      "Bash(npx vercel *)"
+    ],
+    "additionalDirectories": [
+      "/Users/diren/Desktop/arc/app/bill"
+    ]
+  }
+}
